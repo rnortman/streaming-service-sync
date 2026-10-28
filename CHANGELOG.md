@@ -6,6 +6,12 @@ Notable changes to streaming-service-sync. Format follows
 
 ## [Unreleased]
 
+### Security
+
+- Update `rustls` to 0.23.46 (RUSTSEC-2026-0346, -0347, -0348, -0349),
+  `rustls-webpki` to 0.103.16 (RUSTSEC-2026-0382) and `webpki-roots` to
+  1.0.11 (RUSTSEC-2026-0381).
+
 ## [0.6.0] - 2026-10-19
 
 `sss` can now change a Spotify account directly, not only through the
