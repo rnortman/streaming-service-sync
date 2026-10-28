@@ -6,6 +6,8 @@ Notable changes to streaming-service-sync. Format follows
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-10-28
+
 ### Security
 
 - Update `rustls` to 0.23.46 (RUSTSEC-2026-0346, -0347, -0348, -0349),
