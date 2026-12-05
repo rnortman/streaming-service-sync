@@ -6,6 +6,8 @@ Notable changes to streaming-service-sync. Format follows
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-05
+
 ### Security
 
 - Update `rustix` to 1.1.6 (RUSTSEC-2026-0486) and `url` to 2.5.9
