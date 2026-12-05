@@ -6,6 +6,12 @@ Notable changes to streaming-service-sync. Format follows
 
 ## [Unreleased]
 
+### Security
+
+- Update `rustix` to 1.1.6 (RUSTSEC-2026-0486) and `url` to 2.5.9
+  (RUSTSEC-2026-0592), with `form_urlencoded` 1.2.3 as `url` requires.
+- Update `pin-project-lite` to 0.2.19; 0.2.17 was yanked.
+
 ## [0.6.1] - 2026-10-28
 
 ### Security
