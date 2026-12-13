@@ -6,6 +6,8 @@ Notable changes to streaming-service-sync. Format follows
 
 ## [Unreleased]
 
+## [0.6.3] - 2026-12-13
+
 ### Security
 
 - Update `serde_json` to 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650,
