@@ -6,6 +6,13 @@ Notable changes to streaming-service-sync. Format follows
 
 ## [Unreleased]
 
+### Security
+
+- Update `serde_json` to 1.0.157 (RUSTSEC-2026-0649, RUSTSEC-2026-0650,
+  RUSTSEC-2026-0659) and raise its minimum in `Cargo.toml` to match.
+- Update `serde`, `serde_core` and `serde_derive` to 1.0.230; 1.0.229 was
+  yanked. Raise the `serde` minimum to match.
+
 ## [0.6.2] - 2026-12-05
 
 ### Security
